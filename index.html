@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sim's Game Hub</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>🎮 SIM'S GAME HUB</h1>
+        <p>Your Personal Gaming Launcher</p>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+
+        <h2>My Games</h2>
+        <p class="subtitle">Choose your favorite game and start playing!</p>
+
+        <!-- SEARCH BAR -->
+        <input
+            type="text"
+            id="search"
+            placeholder="🔍 Search games..."
+            onkeyup="searchGames()"
+        >
+
+        <!-- GAME LIST -->
+        <div class="game-container" id="gameList">
+
+            <!-- MOBILE LEGENDS -->
+            <div class="game-card" data-name="mobile legends ml">
+                <img
+                    src="ml.jpg"
+                    alt="Mobile Legends"
+                >
+
+                <h3>Mobile Legends</h3>
+                <p>MOBA</p>
+
+                <button onclick="openGame('https://www.mobilelegends.com/')">
+                    PLAY NOW
+                </button>
+            </div>
+
+            <!-- ROBLOX -->
+            <div class="game-card" data-name="roblox">
+                <img
+                    src="https://cdn.simpleicons.org/roblox/FFFFFF"
+                    alt="Roblox"
+                >
+
+                <h3>Roblox</h3>
+                <p>Adventure</p>
+
+                <button onclick="openGame('https://www.roblox.com/')">
+                    PLAY NOW
+                </button>
+            </div>
+
+            <!-- CALL OF DUTY MOBILE -->
+            <div class="game-card" data-name="codm call of duty mobile">
+                <img
+                    src="codm.jpg"
+                    alt="Call of Duty Mobile"
+                >
+
+                <h3>Call of Duty: Mobile</h3>
+                <p>FPS</p>
+
+                <button onclick="openGame('https://www.callofduty.com/mobile')">
+                    PLAY NOW
+                </button>
+            </div>
+
+            <!-- CLASH OF CLANS -->
+            <div class="game-card" data-name="coc clash of clans">
+                <img
+                    src="coc.jpg"
+                    alt="Clash of Clans"
+                >
+
+                <h3>Clash of Clans</h3>
+                <p>Strategy</p>
+
+                <button onclick="openGame('https://supercell.com/en/games/clashofclans/')">
+                    PLAY NOW
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Sim's Game Hub | All Rights Reserved</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
